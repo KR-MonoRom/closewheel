@@ -1,0 +1,309 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>items</key>
+	<array>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>label</key>
+			<string>CloseWheel</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>default</key>
+			<true/>
+			<key>defaults</key>
+			<string>com.monorom.closewheel</string>
+			<key>key</key>
+			<string>enabled</string>
+			<key>label</key>
+			<string>Enabled</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSLinkListCell</string>
+			<key>default</key>
+			<integer>4</integer>
+			<key>defaults</key>
+			<string>com.monorom.closewheel</string>
+			<key>detail</key>
+			<string>PSListItemsController</string>
+			<key>key</key>
+			<string>style</string>
+			<key>label</key>
+			<string>Effect</string>
+			<key>validTitles</key>
+			<array>
+				<string>Ripple wave</string>
+				<string>Fly in</string>
+				<string>Card flip</string>
+				<string>Spin bounce</string>
+				<string>One wheel</string>
+				<string>Double wheel</string>
+				<string>Spiral in</string>
+				<string>Roulette</string>
+				<string>Vortex</string>
+				<string>Bottom dial</string>
+				<string>3D carousel</string>
+				<string>Pulse wheel</string>
+				<string>C. Tornado</string>
+				<string>D. Heart</string>
+				<string>E. Infinity</string>
+				<string>F. Galaxy</string>
+				<string>G. Star burst</string>
+				<string>H. Wave ring</string>
+				<string>I. DNA helix</string>
+				<string>J. 3D globe</string>
+				<string>K. Fountain</string>
+				<string>L. Spinning square</string>
+				<string>M. Twin orbits</string>
+				<string>N. Atom</string>
+			</array>
+			<key>validValues</key>
+			<array>
+				<integer>0</integer>
+				<integer>1</integer>
+				<integer>2</integer>
+				<integer>3</integer>
+				<integer>4</integer>
+				<integer>5</integer>
+				<integer>6</integer>
+				<integer>7</integer>
+				<integer>8</integer>
+				<integer>9</integer>
+				<integer>10</integer>
+				<integer>11</integer>
+				<integer>12</integer>
+				<integer>13</integer>
+				<integer>14</integer>
+				<integer>15</integer>
+				<integer>16</integer>
+				<integer>17</integer>
+				<integer>18</integer>
+				<integer>19</integer>
+				<integer>20</integer>
+				<integer>21</integer>
+				<integer>22</integer>
+				<integer>23</integer>
+			</array>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSLinkListCell</string>
+			<key>default</key>
+			<integer>0</integer>
+			<key>defaults</key>
+			<string>com.monorom.closewheel</string>
+			<key>detail</key>
+			<string>PSListItemsController</string>
+			<key>key</key>
+			<string>order</string>
+			<key>label</key>
+			<string>Landing order</string>
+			<key>validTitles</key>
+			<array>
+				<string>A. Top to bottom</string>
+				<string>B. Around the wheel</string>
+			</array>
+			<key>validValues</key>
+			<array>
+				<integer>0</integer>
+				<integer>1</integer>
+			</array>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSLinkListCell</string>
+			<key>default</key>
+			<integer>0</integer>
+			<key>defaults</key>
+			<string>com.monorom.closewheel</string>
+			<key>detail</key>
+			<string>PSListItemsController</string>
+			<key>key</key>
+			<string>sides</string>
+			<key>label</key>
+			<string>Fly in from</string>
+			<key>validTitles</key>
+			<array>
+				<string>Left and right</string>
+				<string>Left, right, top, bottom</string>
+			</array>
+			<key>validValues</key>
+			<array>
+				<integer>0</integer>
+				<integer>1</integer>
+			</array>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>label</key>
+			<string>Fly in time (seconds)</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSliderCell</string>
+			<key>default</key>
+			<real>0.7</real>
+			<key>defaults</key>
+			<string>com.monorom.closewheel</string>
+			<key>key</key>
+			<string>flyin</string>
+			<key>label</key>
+			<string>Fly in</string>
+			<key>max</key>
+			<real>2.0</real>
+			<key>min</key>
+			<real>0.2</real>
+			<key>showValue</key>
+			<true/>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>label</key>
+			<string>Effect time (seconds)</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSliderCell</string>
+			<key>default</key>
+			<real>1.5</real>
+			<key>defaults</key>
+			<string>com.monorom.closewheel</string>
+			<key>key</key>
+			<string>duration</string>
+			<key>label</key>
+			<string>Effect</string>
+			<key>max</key>
+			<real>5.0</real>
+			<key>min</key>
+			<real>0.3</real>
+			<key>showValue</key>
+			<true/>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>label</key>
+			<string>Gap between landings (seconds)</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSliderCell</string>
+			<key>default</key>
+			<real>0.08</real>
+			<key>defaults</key>
+			<string>com.monorom.closewheel</string>
+			<key>key</key>
+			<string>gap</string>
+			<key>label</key>
+			<string>Gap</string>
+			<key>max</key>
+			<real>0.3</real>
+			<key>min</key>
+			<real>0.0</real>
+			<key>showValue</key>
+			<true/>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>label</key>
+			<string>Spin speed</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSliderCell</string>
+			<key>default</key>
+			<real>1.0</real>
+			<key>defaults</key>
+			<string>com.monorom.closewheel</string>
+			<key>key</key>
+			<string>turns</string>
+			<key>label</key>
+			<string>Speed</string>
+			<key>max</key>
+			<real>3.0</real>
+			<key>min</key>
+			<real>0.5</real>
+			<key>showValue</key>
+			<true/>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>label</key>
+			<string>Start delay (seconds)</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSliderCell</string>
+			<key>default</key>
+			<real>0.0</real>
+			<key>defaults</key>
+			<string>com.monorom.closewheel</string>
+			<key>key</key>
+			<string>delay</string>
+			<key>label</key>
+			<string>Delay</string>
+			<key>max</key>
+			<real>1.0</real>
+			<key>min</key>
+			<real>0.0</real>
+			<key>showValue</key>
+			<true/>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>footerText</key>
+			<string>Instant close also speeds up opening and the app switcher. Respring after changing it.</string>
+			<key>label</key>
+			<string>Options</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>default</key>
+			<true/>
+			<key>defaults</key>
+			<string>com.monorom.closewheel</string>
+			<key>key</key>
+			<string>instant</string>
+			<key>label</key>
+			<string>Instant close</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>default</key>
+			<false/>
+			<key>defaults</key>
+			<string>com.monorom.closewheel</string>
+			<key>key</key>
+			<string>reverse</string>
+			<key>label</key>
+			<string>Reverse direction</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>default</key>
+			<true/>
+			<key>defaults</key>
+			<string>com.monorom.closewheel</string>
+			<key>key</key>
+			<string>dock</string>
+			<key>label</key>
+			<string>Include dock icons</string>
+		</dict>
+	</array>
+	<key>title</key>
+	<string>CloseWheel</string>
+</dict>
+</plist>
