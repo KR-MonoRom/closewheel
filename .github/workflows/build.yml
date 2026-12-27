@@ -1,0 +1,28 @@
+name: Build CloseWheel
+on: [push, workflow_dispatch]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    env:
+      THEOS: ${{ github.workspace }}/../theos
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install packages
+        run: sudo apt-get update && sudo apt-get install -y fakeroot perl rsync libxml2 xz-utils zstd
+      - name: Install Theos, toolchain and SDK
+        run: |
+          git clone --depth 1 --recursive https://github.com/theos/theos.git "$THEOS"
+          mkdir -p "$THEOS/toolchain/linux/iphone"
+          curl -fL https://github.com/L1ghtmann/llvm-project/releases/latest/download/iOSToolchain-x86_64.tar.xz | tar -xJ -C "$THEOS/toolchain/linux/iphone" --strip-components=2
+          git clone --depth 1 --filter=blob:none --sparse https://github.com/theos/sdks.git /tmp/sdks
+          git -C /tmp/sdks sparse-checkout set iPhoneOS16.5.sdk
+          cp -r /tmp/sdks/iPhoneOS16.5.sdk "$THEOS/sdks/"
+      - name: Build rootful
+        run: make clean package FINALPACKAGE=1
+      - name: Build rootless
+        run: make clean package FINALPACKAGE=1 THEOS_PACKAGE_SCHEME=rootless
+      - uses: actions/upload-artifact@v4
+        with:
+          name: CloseWheel-debs
+          path: packages/*.deb
