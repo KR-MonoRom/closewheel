@@ -1,9 +1,12 @@
 Package: com.monorom.closewheel
 Name: CloseWheel
-Version: 1.1.0
+Version: 1.2.0
 Architecture: iphoneos-arm
 Description: Spin wheel and other icon effects when you close an app. 12 styles.
 Maintainer: MonoRom26
 Author: MonoRom26
 Section: MonoRom
 Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
+Conflicts: com.monorom.radialring
+Replaces: com.monorom.radialring
+Provides: com.monorom.radialring
